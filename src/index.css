@@ -1,0 +1,214 @@
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap");
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #252a32;
+  background: #f8f8f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+
+
+/* PROJECTS SECTION */
+
+.projects-section {
+  padding: 110px 8%;
+  background: #f8f8f5;
+}
+
+.projects-heading {
+  margin-bottom: 48px;
+}
+
+.projects-heading h2 {
+  color: #252a32;
+  font-family: "Outfit", sans-serif;
+  font-size: clamp(38px, 4vw, 52px);
+  font-weight: 600;
+  letter-spacing: -1.8px;
+  max-width: 700px;
+}
+
+.projects-heading h2 span {
+  color: #58799e;
+}
+
+.projects-intro {
+  margin-top: 12px;
+  color: #858c95;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.project-card {
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e9edf1;
+  border-radius: 25px;
+  transition: transform 0.25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-visual {
+  position: relative;
+  min-height: 245px;
+  padding: 25px 28px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.nusago-visual {
+  background: #e8eee9;
+  color: #496b59;
+}
+
+.fuzzy-visual {
+  background: #e9edf5;
+  color: #58799e;
+}
+
+.irrigation-visual {
+  background: #e6eee9;
+  color: #47745d;
+}
+
+.project-index {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.project-visual-title {
+  position: relative;
+  z-index: 1;
+}
+
+.project-visual-title > span {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.project-visual-title h3 {
+  font-family: "Outfit", sans-serif;
+  font-size: clamp(32px, 4vw, 45px);
+  font-weight: 600;
+  letter-spacing: -1.5px;
+}
+
+.project-decoration {
+  position: absolute;
+  right: 25px;
+  bottom: 10px;
+  font-family: "Outfit", sans-serif;
+  font-size: 110px;
+  opacity: 0.13;
+}
+
+.project-info {
+  padding: 27px 28px 30px;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.project-tags span {
+  padding: 7px 12px;
+  border-radius: 50px;
+  background: #f0f3f6;
+  color: #687b8f;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.project-info h3 {
+  margin-bottom: 10px;
+  color: #252a32;
+  font-family: "Outfit", sans-serif;
+  font-size: 23px;
+  font-weight: 600;
+}
+
+.project-info > p {
+  min-height: 58px;
+  margin-bottom: 20px;
+  color: #737b85;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #58799e;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.project-link span {
+  transition: transform 0.2s ease;
+}
+
+.project-link:hover span {
+  transform: translate(3px, -3px);
+}
+
+.project-status {
+  display: inline-block;
+  color: #8190a0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* PROJECTS RESPONSIVE */
+
+@media (max-width: 768px) {
+  .projects-section {
+    padding: 80px 6%;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-visual {
+    min-height: 220px;
+  }
+}
